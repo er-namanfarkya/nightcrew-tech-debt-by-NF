@@ -1,0 +1,27 @@
+{
+  "name": "nightcrew",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crash-safe Tech Debt Night Crew agent team",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "lint": "tsc --noEmit --strict --noUnusedLocals --noUnusedParameters --target ES2022 --module NodeNext --moduleResolution NodeNext --types node src/sandbox/strings.ts",
+    "start": "tsx src/scheduler.ts",
+    "night-shift": "tsx src/scheduler.ts --night-shift",
+    "sandbox:check": "npm run lint && vitest run src/sandbox"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "latest",
+    "@future-agi/omega-memory": "latest",
+    "@future-agi/omega-sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}
