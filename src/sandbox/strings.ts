@@ -3,7 +3,8 @@ export function normalizeLabel(value: string): string {
     .trim()
     .toLocaleLowerCase("en-US")
     .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
+  .replace(/^-+/, "")
+  .replace(/-+$/, "");
 }
 
 export function summarizeText(value: string, maxLength = 160): string {
