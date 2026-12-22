@@ -28,7 +28,12 @@ export function loadEnvFile(path = resolve(process.cwd(), ".env"), target: NodeJ
       value = value.slice(1, -1);
       if (quote === '"') value = value.replace(/\\n/g, "\n").replace(/\\r/g, "\r").replace(/\\\\/g, "\\");
     } else {
-      value = value.replace(/\s+#.*$/, "").trimEnd();
+    const commentIndex = value.indexOf("#");
+      if (commentIndex !== -1 && commentIndex > 0 && /\s/.test(value[commentIndex - 1])) {
+          value = value.slice(0, commentIndex);
+      }
+      value = value.trimEnd();
+      
     }
     target[key] = value;
     loaded += 1;
