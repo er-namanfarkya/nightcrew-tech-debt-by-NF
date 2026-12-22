@@ -1,10 +1,13 @@
 export function normalizeLabel(value: string): string {
-  return value
-    .trim()
-    .toLocaleLowerCase("en-US")
-    .replace(/[^a-z0-9]+/g, "-")
-  .replace(/^-+/, "")
-  .replace(/-+$/, "");
+ let result = value
+  .trim()
+  .toLocaleLowerCase("en-US")
+  .replace(/[^a-z0-9]+/g, "-");
+
+while (result.startsWith("-")) result = result.slice(1);
+while (result.endsWith("-")) result = result.slice(0, -1);
+
+return result;
 }
 
 export function summarizeText(value: string, maxLength = 160): string {
