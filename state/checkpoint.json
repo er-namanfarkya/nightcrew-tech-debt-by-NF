@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "cycle": 1,
+  "updatedAt": "2026-12-21T22:56:35.169Z",
+  "currentStep": "scout",
+  "issues": [],
+  "resumeCount": 0,
+  "lastCrash": "Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY"
+}

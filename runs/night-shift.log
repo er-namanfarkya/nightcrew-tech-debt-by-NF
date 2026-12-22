@@ -1,0 +1,5 @@
+2026-12-21T22:56:35.158Z | workflow | cycle | started | cycle=1 step=scout
+2026-12-21T22:56:35.168Z | scout | discover | started | querying SonarQube Cloud
+2026-12-21T22:56:35.169Z | workflow | scout | crashed | Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY
+2026-12-21T22:56:35.176Z | scheduler | shutdown | complete | run finished
+2026-12-21T22:56:35.176Z | scheduler | fatal | failed | Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY

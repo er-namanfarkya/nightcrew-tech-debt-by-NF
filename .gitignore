@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+.nightcrew-worktrees/
+*.log
+!runs/night-shift.log
+!reports/morning-report.md
