@@ -3,3 +3,120 @@
 2026-12-21T22:56:35.169Z | workflow | scout | crashed | Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY
 2026-12-21T22:56:35.176Z | scheduler | shutdown | complete | run finished
 2026-12-21T22:56:35.176Z | scheduler | fatal | failed | Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY
+2026-12-23T10:56:51.028Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T10:56:51.099Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T10:56:51.100Z | scout | scout | crashed | Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY
+2026-12-23T10:56:51.106Z | scheduler | shutdown | complete | run finished
+2026-12-23T10:56:51.106Z | scheduler | fatal | failed | Sonar configuration incomplete; set SONAR_HOST_URL, SONAR_TOKEN, SONAR_ORG, and SONAR_PROJECT_KEY
+2026-12-23T11:03:06.906Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T11:03:06.991Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T11:03:07.734Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T11:03:07.750Z | verifier | cycle | complete | cycle=1
+2026-12-23T11:18:07.764Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T11:18:07.801Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T11:18:10.108Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T11:18:10.125Z | verifier | cycle | complete | cycle=1
+2026-12-23T11:33:10.152Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T11:33:10.170Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T11:33:11.069Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T11:33:11.085Z | verifier | cycle | complete | cycle=1
+2026-12-23T11:48:11.114Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T11:48:11.142Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T11:48:11.985Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T11:48:12.004Z | verifier | cycle | complete | cycle=1
+2026-12-23T12:03:12.026Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T12:03:12.085Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T12:03:13.825Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T12:03:13.851Z | verifier | cycle | complete | cycle=1
+2026-12-23T12:18:13.876Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T12:18:13.898Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T12:18:14.767Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T12:18:14.783Z | verifier | cycle | complete | cycle=1
+2026-12-23T12:33:14.811Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T12:33:14.828Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T12:33:15.772Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T12:33:15.786Z | verifier | cycle | complete | cycle=1
+2026-12-23T12:48:15.809Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T12:48:15.828Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T12:48:16.921Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T12:48:16.942Z | verifier | cycle | complete | cycle=1
+2026-12-23T13:03:16.970Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T13:03:16.987Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T13:03:17.781Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T13:03:17.792Z | verifier | cycle | complete | cycle=1
+2026-12-23T13:18:17.816Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T13:18:17.835Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T13:18:18.903Z | scout | discover | ok | queued=0 health=run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT)
+2026-12-23T13:18:18.919Z | verifier | cycle | complete | cycle=1
+2026-12-23T13:32:18.935Z | scheduler | shutdown | requested | SIGINT; finishing current step before exit
+2026-12-23T13:32:18.939Z | scheduler | shutdown | complete | graceful stop
+2026-12-23T13:34:59.297Z | workflow | resume | ok | resuming at complete
+2026-12-23T13:34:59.298Z | scout | cycle | started | cycle=2 step=complete
+2026-12-23T13:34:59.375Z | verifier | cycle | complete | cycle=2
+2026-12-23T13:49:59.390Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T13:49:59.410Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T13:50:08.847Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — ings.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 2[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 19:20:06 [2m   Duration [22m 305ms[2m (transform 44ms, setup 0ms, collect 42ms, tests 2ms, environment 0ms, prepare 85ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T13:50:09.029Z | verifier | cycle | complete | cycle=1
+2026-12-23T14:05:09.049Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T14:05:09.075Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T14:05:18.255Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — ngs.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 6[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 19:35:13 [2m   Duration [22m 394ms[2m (transform 59ms, setup 0ms, collect 63ms, tests 6ms, environment 0ms, prepare 113ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T14:05:18.265Z | verifier | cycle | complete | cycle=1
+2026-12-23T14:20:18.287Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T14:20:18.315Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T14:20:28.093Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — ngs.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 4[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 19:50:23 [2m   Duration [22m 496ms[2m (transform 65ms, setup 0ms, collect 68ms, tests 4ms, environment 0ms, prepare 183ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T14:20:28.107Z | verifier | cycle | complete | cycle=1
+2026-12-23T14:35:28.132Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T14:35:28.163Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T14:35:39.254Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — ngs.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 4[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 20:05:34 [2m   Duration [22m 569ms[2m (transform 78ms, setup 0ms, collect 72ms, tests 4ms, environment 0ms, prepare 225ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T14:35:39.277Z | verifier | cycle | complete | cycle=1
+2026-12-23T14:50:39.308Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T14:50:39.422Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T14:50:56.485Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 20:20:48 [2m   Duration [22m 1.01s[2m (transform 103ms, setup 0ms, collect 101ms, tests 5ms, environment 0ms, prepare 297ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T14:50:56.512Z | verifier | cycle | complete | cycle=1
+2026-12-23T15:05:56.554Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T15:05:56.665Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T15:06:13.372Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 20:36:05 [2m   Duration [22m 986ms[2m (transform 104ms, setup 0ms, collect 102ms, tests 5ms, environment 1ms, prepare 307ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T15:06:13.408Z | verifier | cycle | complete | cycle=1
+2026-12-23T15:21:13.447Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T15:21:13.563Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T15:21:34.138Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 20:51:23 [2m   Duration [22m 961ms[2m (transform 122ms, setup 0ms, collect 110ms, tests 5ms, environment 0ms, prepare 335ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T15:21:34.170Z | verifier | cycle | complete | cycle=1
+2026-12-23T15:36:34.219Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T15:36:34.336Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T15:36:51.100Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 21:06:42 [2m   Duration [22m 1.00s[2m (transform 107ms, setup 0ms, collect 105ms, tests 5ms, environment 0ms, prepare 276ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T15:36:51.130Z | verifier | cycle | complete | cycle=1
+2026-12-23T15:51:51.169Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T15:51:51.287Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T15:52:10.081Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 21:22:01 [2m   Duration [22m 987ms[2m (transform 110ms, setup 0ms, collect 111ms, tests 5ms, environment 0ms, prepare 330ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T15:52:10.109Z | verifier | cycle | complete | cycle=1
+2026-12-23T16:07:10.146Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T16:07:10.271Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T16:07:28.907Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 21:37:19 [2m   Duration [22m 969ms[2m (transform 103ms, setup 0ms, collect 101ms, tests 5ms, environment 0ms, prepare 283ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T16:07:28.939Z | verifier | cycle | complete | cycle=1
+2026-12-23T16:22:28.981Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T16:22:29.114Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T16:22:48.548Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 21:52:37 [2m   Duration [22m 990ms[2m (transform 162ms, setup 0ms, collect 158ms, tests 5ms, environment 0ms, prepare 314ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T16:22:48.579Z | verifier | cycle | complete | cycle=1
+2026-12-23T16:37:48.614Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T16:37:48.725Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T16:38:05.912Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 5[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 22:07:57 [2m   Duration [22m 1.01s[2m (transform 152ms, setup 0ms, collect 142ms, tests 5ms, environment 0ms, prepare 368ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T16:38:05.951Z | verifier | cycle | complete | cycle=1
+2026-12-23T16:53:06.045Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T16:53:06.210Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T16:53:24.306Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — s.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 6[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 22:23:15 [2m   Duration [22m 1.01s[2m (transform 149ms, setup 0ms, collect 160ms, tests 6ms, environment 0ms, prepare 316ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T16:53:24.348Z | verifier | cycle | complete | cycle=1
+2026-12-23T17:08:24.452Z | scout | cycle | started | cycle=1 step=scout
+2026-12-23T17:08:24.591Z | scout | discover | started | querying SonarQube Cloud
+2026-12-23T17:08:33.193Z | scout | discover | ok | queued=0 health=run sandbox:check: PASS — ngs.ts [1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF[39m  [32m✓[39m src/sandbox/strings.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 4[2mms[22m[39m [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m [2m   Start at [22m 22:38:29 [2m   Duration [22m 529ms[2m (transform 77ms, setup 0ms, collect 76ms, tests 4ms, environment 0ms, prepare 133ms)[22m; run build: PASS — > nightcrew@1.0.0 build > tsc -p tsconfig.json
+2026-12-23T17:08:33.216Z | verifier | cycle | complete | cycle=1
+2026-12-23T17:09:05.824Z | scheduler | shutdown | requested | SIGINT; finishing current step before exit
+2026-12-23T17:09:05.827Z | scheduler | shutdown | complete | graceful stop
+2026-12-23T17:10:47.915Z | workflow | resume | ok | resuming at complete
+2026-12-23T17:10:47.916Z | scout | cycle | started | cycle=2 step=complete
+2026-12-23T17:10:48.550Z | verifier | cycle | complete | cycle=2
+2026-12-23T17:12:47.907Z | scheduler | shutdown | requested | SIGINT; finishing current step before exit
+2026-12-23T17:12:47.910Z | scheduler | shutdown | complete | graceful stop
+2026-12-23T17:13:23.142Z | workflow | resume | ok | resuming at complete
+2026-12-23T17:13:23.143Z | scout | cycle | started | cycle=3 step=complete
+2026-12-23T17:13:23.639Z | verifier | cycle | complete | cycle=3
+2026-12-23T17:13:23.667Z | scheduler | shutdown | complete | run finished

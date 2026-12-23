@@ -1,0 +1,401 @@
+[
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "scout"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "scout",
+      "actorId": "scout"
+    },
+    "content": "{\"cycle\":1,\"step\":\"scout\",\"issueCount\":0,\"resumeCount\":0,\"gate\":null}",
+    "id": "mem_dd30d2db-7429-4027-aeeb-407d9b63cfd6",
+    "createdAt": "2026-12-23T17:13:23.647Z",
+    "updatedAt": "2026-12-23T17:13:23.647Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT) \"}",
+    "id": "mem_923aee21-04e9-4507-8de6-c375001d4b70",
+    "createdAt": "2026-12-23T17:13:23.647Z",
+    "updatedAt": "2026-12-23T17:13:23.647Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 2,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":2,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":1,\"gate\":\"run sandbox:check: FAIL (exit ENOENT) ; run build: FAIL (exit ENOENT) \"}",
+    "id": "mem_d67dd500-7a81-4a3a-a70e-5454abeb0d76",
+    "createdAt": "2026-12-23T17:13:23.648Z",
+    "updatedAt": "2026-12-23T17:13:23.648Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — ings.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 2\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 19:20:06\\n\\u001b[2m   Duration \\u001b[22m 305ms\\u001b[2m (transform 44ms, setup 0ms, collect 42ms, tests 2ms, environment 0ms, prepare 85ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_a83c14b6-3a16-43d1-abf9-2dd6dd6f2096",
+    "createdAt": "2026-12-23T17:13:23.648Z",
+    "updatedAt": "2026-12-23T17:13:23.648Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — ngs.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 6\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 19:35:13\\n\\u001b[2m   Duration \\u001b[22m 394ms\\u001b[2m (transform 59ms, setup 0ms, collect 63ms, tests 6ms, environment 0ms, prepare 113ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_716fe899-6f35-4722-a53a-59c3c2508edd",
+    "createdAt": "2026-12-23T17:13:23.649Z",
+    "updatedAt": "2026-12-23T17:13:23.649Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — ngs.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 4\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 19:50:23\\n\\u001b[2m   Duration \\u001b[22m 496ms\\u001b[2m (transform 65ms, setup 0ms, collect 68ms, tests 4ms, environment 0ms, prepare 183ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_1057e9c3-74ba-47fe-b728-be6a612dae80",
+    "createdAt": "2026-12-23T17:13:23.650Z",
+    "updatedAt": "2026-12-23T17:13:23.650Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — ngs.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 4\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 20:05:34\\n\\u001b[2m   Duration \\u001b[22m 569ms\\u001b[2m (transform 78ms, setup 0ms, collect 72ms, tests 4ms, environment 0ms, prepare 225ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_6ce5b529-c18c-4f47-a726-20313a348e34",
+    "createdAt": "2026-12-23T17:13:23.651Z",
+    "updatedAt": "2026-12-23T17:13:23.651Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 20:20:48\\n\\u001b[2m   Duration \\u001b[22m 1.01s\\u001b[2m (transform 103ms, setup 0ms, collect 101ms, tests 5ms, environment 0ms, prepare 297ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_bbc4be68-da93-475b-b9a5-c2c76178ef33",
+    "createdAt": "2026-12-23T17:13:23.652Z",
+    "updatedAt": "2026-12-23T17:13:23.652Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 20:36:05\\n\\u001b[2m   Duration \\u001b[22m 986ms\\u001b[2m (transform 104ms, setup 0ms, collect 102ms, tests 5ms, environment 1ms, prepare 307ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_4a14668e-9b82-43d9-a4b4-4575a264a2e1",
+    "createdAt": "2026-12-23T17:13:23.653Z",
+    "updatedAt": "2026-12-23T17:13:23.653Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 20:51:23\\n\\u001b[2m   Duration \\u001b[22m 961ms\\u001b[2m (transform 122ms, setup 0ms, collect 110ms, tests 5ms, environment 0ms, prepare 335ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_8aa85d8b-a41a-486e-8eb2-8ecbccd17d83",
+    "createdAt": "2026-12-23T17:13:23.654Z",
+    "updatedAt": "2026-12-23T17:13:23.654Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 21:06:42\\n\\u001b[2m   Duration \\u001b[22m 1.00s\\u001b[2m (transform 107ms, setup 0ms, collect 105ms, tests 5ms, environment 0ms, prepare 276ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_120f2a62-74ae-4008-b457-8d6eda441919",
+    "createdAt": "2026-12-23T17:13:23.655Z",
+    "updatedAt": "2026-12-23T17:13:23.655Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 21:22:01\\n\\u001b[2m   Duration \\u001b[22m 987ms\\u001b[2m (transform 110ms, setup 0ms, collect 111ms, tests 5ms, environment 0ms, prepare 330ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_90305a78-9b09-4608-8f7b-f7d917aaf706",
+    "createdAt": "2026-12-23T17:13:23.656Z",
+    "updatedAt": "2026-12-23T17:13:23.656Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 21:37:19\\n\\u001b[2m   Duration \\u001b[22m 969ms\\u001b[2m (transform 103ms, setup 0ms, collect 101ms, tests 5ms, environment 0ms, prepare 283ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_ceecb2a6-1d38-4e2d-a144-712ffeaa519b",
+    "createdAt": "2026-12-23T17:13:23.656Z",
+    "updatedAt": "2026-12-23T17:13:23.656Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 21:52:37\\n\\u001b[2m   Duration \\u001b[22m 990ms\\u001b[2m (transform 162ms, setup 0ms, collect 158ms, tests 5ms, environment 0ms, prepare 314ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_48b4614d-17fb-4fb8-88c8-916d9ebadbb7",
+    "createdAt": "2026-12-23T17:13:23.657Z",
+    "updatedAt": "2026-12-23T17:13:23.657Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 5\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 22:07:57\\n\\u001b[2m   Duration \\u001b[22m 1.01s\\u001b[2m (transform 152ms, setup 0ms, collect 142ms, tests 5ms, environment 0ms, prepare 368ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_de428de1-60b9-444b-92c5-db3b1193b69c",
+    "createdAt": "2026-12-23T17:13:23.658Z",
+    "updatedAt": "2026-12-23T17:13:23.658Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — s.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 6\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 22:23:15\\n\\u001b[2m   Duration \\u001b[22m 1.01s\\u001b[2m (transform 149ms, setup 0ms, collect 160ms, tests 6ms, environment 0ms, prepare 316ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_2dbfece5-e0d0-4432-a13a-476ac9617ccb",
+    "createdAt": "2026-12-23T17:13:23.659Z",
+    "updatedAt": "2026-12-23T17:13:23.659Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 1,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":1,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":0,\"gate\":\"run sandbox:check: PASS — ngs.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 4\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 22:38:29\\n\\u001b[2m   Duration \\u001b[22m 529ms\\u001b[2m (transform 77ms, setup 0ms, collect 76ms, tests 4ms, environment 0ms, prepare 133ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_e8698684-c1cc-4c87-b195-6c68e03d8914",
+    "createdAt": "2026-12-23T17:13:23.659Z",
+    "updatedAt": "2026-12-23T17:13:23.659Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 2,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":2,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":1,\"gate\":\"run sandbox:check: PASS — ngs.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 4\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 22:38:29\\n\\u001b[2m   Duration \\u001b[22m 529ms\\u001b[2m (transform 77ms, setup 0ms, collect 76ms, tests 4ms, environment 0ms, prepare 133ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_90f93e35-50f2-4b39-bc7e-0ae69aa6b9c8",
+    "createdAt": "2026-12-23T17:13:23.660Z",
+    "updatedAt": "2026-12-23T17:13:23.660Z"
+  },
+  {
+    "scope": "global",
+    "kind": "episodic",
+    "importance": 0.7,
+    "tags": [
+      "nightcrew",
+      "workflow",
+      "complete"
+    ],
+    "metadata": {
+      "nightcrew": "nightcrew",
+      "recordType": "workflow-checkpoint",
+      "cycle": 3,
+      "workflowStep": "complete",
+      "actorId": "verifier"
+    },
+    "content": "{\"cycle\":3,\"step\":\"complete\",\"issueCount\":0,\"resumeCount\":2,\"gate\":\"run sandbox:check: PASS — ngs.ts\\n\\n\\n\\u001b[1m\\u001b[7m\\u001b[36m RUN \\u001b[39m\\u001b[27m\\u001b[22m \\u001b[36mv2.1.9 \\u001b[39m\\u001b[90mC:/Users/Sanyam Maru/nightcrew-tech-debt-by-NF\\u001b[39m\\n\\n \\u001b[32m✓\\u001b[39m src/sandbox/strings.test.ts \\u001b[2m(\\u001b[22m\\u001b[2m2 tests\\u001b[22m\\u001b[2m)\\u001b[22m\\u001b[90m 4\\u001b[2mms\\u001b[22m\\u001b[39m\\n\\n\\u001b[2m Test Files \\u001b[22m \\u001b[1m\\u001b[32m1 passed\\u001b[39m\\u001b[22m\\u001b[90m (1)\\u001b[39m\\n\\u001b[2m      Tests \\u001b[22m \\u001b[1m\\u001b[32m2 passed\\u001b[39m\\u001b[22m\\u001b[90m (2)\\u001b[39m\\n\\u001b[2m   Start at \\u001b[22m 22:38:29\\n\\u001b[2m   Duration \\u001b[22m 529ms\\u001b[2m (transform 77ms, setup 0ms, collect 76ms, tests 4ms, environment 0ms, prepare 133ms)\\u001b[22m; run build: PASS — > nightcrew@1.0.0 build\\n> tsc -p tsconfig.json\"}",
+    "id": "mem_8347a1c4-6103-4c19-9552-544b3a977307",
+    "createdAt": "2026-12-23T17:13:23.661Z",
+    "updatedAt": "2026-12-23T17:13:23.661Z"
+  }
+]
